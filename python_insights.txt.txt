@@ -1,0 +1,5 @@
+PYTHON INSIGHTS
+Python is used to simulate real-time sales data by generating random transactions.
+It continuously inserts new records into the database, creating a live data environment.
+Automation reduces manual effort and ensures continuous data flow.
+It acts as the data generation layer of the project.

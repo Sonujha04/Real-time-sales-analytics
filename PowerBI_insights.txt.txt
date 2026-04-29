@@ -1,0 +1,7 @@
+POWER BI INSIGHTS
+Power BI is used to visualize data through interactive dashboards.
+It tracks:
+Total Sales, Total Orders, Average Order Value
+Region-wise and Category-wise performance
+Slicers and filters allow dynamic and user-driven analysis.
+Helps in quick and data-driven decision making.

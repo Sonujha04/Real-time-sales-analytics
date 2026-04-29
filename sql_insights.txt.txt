@@ -1,0 +1,7 @@
+SQL INSIGHTS
+SQL is used to store structured sales data in the database.
+Queries help in:
+Identifying top-selling products
+Analyzing region-wise revenue
+Tracking time-based sales trends
+Aggregation functions (SUM, COUNT, GROUP BY) are used to extract meaningful insights.
