@@ -98,6 +98,7 @@ python data_generator.py
 ## Screenshots
 
 <img width="1307" height="729" alt="image" src="https://github.com/user-attachments/assets/e626e493-92c5-42c4-aaa9-9ae9215fbf11" />
+<img width="1354" height="807" alt="image" src="https://github.com/user-attachments/assets/f5b8dbe8-529a-4c6f-a5fa-ec07b489603c" />
 
 
 ## Use Cases
